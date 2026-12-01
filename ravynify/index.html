@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ravynify</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Archivo+Black&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <a href="#/" class="logo">Ravynify</a>
+    <nav class="nav" id="nav">
+      <a href="#/" data-r="home">Beranda</a>
+      <a href="#/cari" data-r="cari">Cari</a>
+      <a href="#/playlist" data-r="playlist">Playlist</a>
+      <a href="#/profil" data-r="profil">Profil</a>
+    </nav>
+    <button id="authBtn" class="btn lime">Masuk Spotify</button>
+  </header>
+
+  <div class="ticker" aria-hidden="true"><div class="ticker-in">
+    <span>DENGERIN • SIMPAN • ULANGI •</span><span>DENGERIN • SIMPAN • ULANGI •</span>
+    <span>DENGERIN • SIMPAN • ULANGI •</span><span>DENGERIN • SIMPAN • ULANGI •</span>
+  </div></div>
+
+  <main id="view"></main>
+
+  <aside id="player" class="player" hidden>
+    <div class="np">
+      <img id="npCover" alt="">
+      <div class="meta"><strong id="npTitle"></strong><span id="npArtist"></span><small id="npInfo"></small></div>
+    </div>
+    <iframe id="embed" title="Spotify player" allow="autoplay; clipboard-write; encrypted-media" loading="lazy"></iframe>
+    <button id="closeBtn" class="btn yellow" aria-label="Tutup player">✕</button>
+  </aside>
+
+  <dialog id="dlg" class="card">
+    <h3>Simpan ke playlist</h3>
+    <div id="dlgList" class="dlg-list"></div>
+    <form id="newPl" class="row">
+      <input id="newName" placeholder="Playlist baru..." required maxlength="40">
+      <button class="btn pink">Buat</button>
+    </form>
+    <button id="dlgClose" class="btn yellow" type="button">Tutup</button>
+  </dialog>
+
+  <div id="wipe" class="wipe" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+  <script src="app.js"></script>
+</body>
+</html>
